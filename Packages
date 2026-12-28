@@ -1,0 +1,46 @@
+Package: hl7
+Version: 0.6.2-1
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 1956
+Depends: libc6
+Filename: ./hl7-cli_0.6.2_arm64.deb
+Size: 562276
+MD5sum: 2a751f181450775265fd0a0e0a1713a9
+SHA1: c233801909e04cad072cc6e83853c5514c327fd6
+SHA256: afc214b7ce6bbf208b21f1fb155ce4017a601e830b741e30340f510628460c8d
+Section: utils
+Priority: optional
+Homepage: https://github.com/hl7-rust/hl7-rust
+Description: HL7® command line: the `hl7` command, which reads, queries, checks, modifies,
+ converts, and fakes Health Level Seven (HL7) version 2 messages — `hl7 v2`,
+ `hl7 convert`, and `hl7 fake` — over the hl7-rust crates. HL7®, and FHIR®
+ are the registered trademarks of Health Level Seven International and their use
+ of these trademarks does not constitute an endorsement by HL7. This project is
+ an independent work.
+ Read, query, check, modify, convert, and fake HL7® version 2 messages from the
+ command line.
+
+Package: hl7
+Version: 0.6.2-1
+Architecture: amd64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 2228
+Depends: libc6
+Filename: ./hl7-cli_0.6.2_amd64.deb
+Size: 646684
+MD5sum: 10d726637d6584e04a0c610f8817207d
+SHA1: 41bb07337284bae011606efc8d1bd0b1eb9f7d05
+SHA256: 8840ad75a94a06b2f4a312a2050d524d2fbfd1473a6f946d8df8cd3f5fa99df1
+Section: utils
+Priority: optional
+Homepage: https://github.com/hl7-rust/hl7-rust
+Description: HL7® command line: the `hl7` command, which reads, queries, checks, modifies,
+ converts, and fakes Health Level Seven (HL7) version 2 messages — `hl7 v2`,
+ `hl7 convert`, and `hl7 fake` — over the hl7-rust crates. HL7®, and FHIR®
+ are the registered trademarks of Health Level Seven International and their use
+ of these trademarks does not constitute an endorsement by HL7. This project is
+ an independent work.
+ Read, query, check, modify, convert, and fake HL7® version 2 messages from the
+ command line.
+
