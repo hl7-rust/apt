@@ -1,6 +1,6 @@
 # hl7 APT Repository
 
-Official Debian/Ubuntu APT repository for **hl7** (latest: `0.7.0`).
+Official Debian/Ubuntu APT repository for **hl7** (latest: `0.8.0`).
 
 ## Installation
 
@@ -24,6 +24,8 @@ sudo apt install hl7
 
 - [hl7_0.7.0_amd64.deb](https://hl7-rust.github.io/apt/hl7_0.7.0_amd64.deb)
 - [hl7_0.7.0_arm64.deb](https://hl7-rust.github.io/apt/hl7_0.7.0_arm64.deb)
+- [hl7_0.8.0_amd64.deb](https://hl7-rust.github.io/apt/hl7_0.8.0_amd64.deb)
+- [hl7_0.8.0_arm64.deb](https://hl7-rust.github.io/apt/hl7_0.8.0_arm64.deb)
 - [hl7-cli_0.6.2_amd64.deb](https://hl7-rust.github.io/apt/hl7-cli_0.6.2_amd64.deb)
 - [hl7-cli_0.6.2_arm64.deb](https://hl7-rust.github.io/apt/hl7-cli_0.6.2_arm64.deb)
 

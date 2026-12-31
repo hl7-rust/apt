@@ -2,9 +2,9 @@ Origin: hl7-rust
 Label: hl7-rust
 Suite: stable
 Codename: stable
-Date: Wed, 30 Dec 2026 07:47:17 +0000
+Date: Thu, 31 Dec 2026 13:27:22 +0000
 Architectures: amd64 arm64
 Components: main
 SHA256:
- d7c1c5f43935a7f817f8fecf2e5bcf10fe4802b94ee66f06f71080601a267c53 3880 Packages
- 4c53adf99b359803a86dd9b5de3bd389abd2324e5245fa7afcbf2f3c0487af00 1009 Packages.gz
+ fd80271e74ee9651aebd5e7c22264cb8b1db4c6a7ba118b872bdc4e16d59b35a 5816 Packages
+ 615f4da6c0a6113e8ed34dbc962295324a4b397b4defc32be16349c165b1c003 1240 Packages.gz
