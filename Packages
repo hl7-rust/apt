@@ -136,3 +136,49 @@ Description: HL7® command line: the `hl7` command, which reads, queries, checks
  Read, query, check, modify, convert, and fake HL7® version 2 messages from the
  command line.
 
+Package: hl7
+Version: 0.9.0-1
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 1872
+Depends: libc6
+Filename: ./hl7_0.9.0_arm64.deb
+Size: 574232
+MD5sum: 77fd8d7cd8371ae317c02b756b37ce4b
+SHA1: 74a940085cba3d3019e55ef46278385a1bfef31d
+SHA256: 8e567a83e5dc2d497fd05ef8acd679312bafd810c08c4b6b1d1767c1315a3218
+Section: utils
+Priority: optional
+Homepage: https://github.com/hl7-rust/hl7-rust
+Description: HL7® command line: the `hl7` command, which reads, queries, checks, modifies,
+ converts, and fakes Health Level Seven (HL7) version 2 messages — `hl7 v2`,
+ `hl7 convert`, and `hl7 fake` — over the hl7-rust crates. HL7®, and FHIR®
+ are the registered trademarks of Health Level Seven International and their use
+ of these trademarks does not constitute an endorsement by HL7. This project is
+ an independent work.
+ Read, query, check, modify, convert, and fake HL7® version 2 messages from the
+ command line.
+
+Package: hl7
+Version: 0.9.0-1
+Architecture: amd64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 2327
+Depends: libc6
+Filename: ./hl7_0.9.0_amd64.deb
+Size: 673712
+MD5sum: 27d2afb125a03a95619cd04bb4e99b52
+SHA1: 1934f580192e566ecbf4813ec6a5355fb9ecf9dd
+SHA256: cc598cac1810f1133ffd01a2f8df2bf99eb8e1869d9314d46585474c1060783c
+Section: utils
+Priority: optional
+Homepage: https://github.com/hl7-rust/hl7-rust
+Description: HL7® command line: the `hl7` command, which reads, queries, checks, modifies,
+ converts, and fakes Health Level Seven (HL7) version 2 messages — `hl7 v2`,
+ `hl7 convert`, and `hl7 fake` — over the hl7-rust crates. HL7®, and FHIR®
+ are the registered trademarks of Health Level Seven International and their use
+ of these trademarks does not constitute an endorsement by HL7. This project is
+ an independent work.
+ Read, query, check, modify, convert, and fake HL7® version 2 messages from the
+ command line.
+
